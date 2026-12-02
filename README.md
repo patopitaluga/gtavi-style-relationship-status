@@ -4,6 +4,8 @@ A relationship-status page inspired by the look of GTA VI. It uses OpenAI's imag
 
 ![Example character image output](output-example.jpg)
 
+Live: https://patopitaluga.github.io/gtavi-style-relationship-status/
+
 ## Index
 
 - [Setup](#setup)
